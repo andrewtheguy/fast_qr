@@ -1,4 +1,4 @@
-use crate::{hardcode, polynomials, Version, ECL};
+use crate::{ECL, Version, hardcode, polynomials};
 
 #[test]
 fn error_code_computation_01() {
@@ -11,7 +11,9 @@ fn error_code_computation_01() {
     let div = polynomials::division(&vec, generator_polynomials);
     assert_eq!(
         div[255 - generator_polynomials.len() + 1..],
-        [213, 199, 11, 45, 115, 247, 241, 223, 229, 248, 154, 117, 154, 111, 86, 161, 111, 39]
+        [
+            213, 199, 11, 45, 115, 247, 241, 223, 229, 248, 154, 117, 154, 111, 86, 161, 111, 39
+        ]
     )
 }
 
@@ -30,7 +32,9 @@ fn error_code_computation_02() {
 
     assert_eq!(
         div[255 - generator_polynomials.len() + 1..],
-        [87, 204, 96, 60, 202, 182, 124, 157, 200, 134, 27, 129, 209, 17, 163, 163, 120, 133]
+        [
+            87, 204, 96, 60, 202, 182, 124, 157, 200, 134, 27, 129, 209, 17, 163, 163, 120, 133
+        ]
     )
 }
 
@@ -48,7 +52,9 @@ fn error_code_computation_03() {
 
     assert_eq!(
         div[255 - generator_polynomials.len() + 1..],
-        [148, 116, 177, 212, 76, 133, 75, 242, 238, 76, 195, 230, 189, 10, 108, 240, 192, 141]
+        [
+            148, 116, 177, 212, 76, 133, 75, 242, 238, 76, 195, 230, 189, 10, 108, 240, 192, 141
+        ]
     )
 }
 
@@ -66,7 +72,9 @@ fn error_code_computation_04() {
 
     assert_eq!(
         div[255 - generator_polynomials.len() + 1..],
-        [235, 159, 5, 173, 24, 147, 59, 33, 106, 40, 255, 172, 82, 2, 131, 32, 178, 236]
+        [
+            235, 159, 5, 173, 24, 147, 59, 33, 106, 40, 255, 172, 82, 2, 131, 32, 178, 236
+        ]
     )
 }
 

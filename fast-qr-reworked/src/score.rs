@@ -3,10 +3,10 @@
 
 #![warn(missing_docs)]
 
+use crate::QRCode;
 #[cfg(test)]
 use crate::default::transpose;
 use crate::module::{Module, ModuleType};
-use crate::QRCode;
 
 use super::hardcode;
 

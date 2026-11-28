@@ -1,8 +1,8 @@
 #[test]
 fn check_svg_is_not_inverted() {
-    use crate::convert::svg::SvgBuilder;
     use crate::convert::Builder;
-    use crate::{QRBuilder, Version, ECL};
+    use crate::convert::svg::SvgBuilder;
+    use crate::{ECL, QRBuilder, Version};
 
     let qrcode = QRBuilder::new("Test")
         .ecl(ECL::M)
@@ -32,7 +32,7 @@ fn root_tag(svg: &str) -> &str {
 }
 
 fn sample_qrcode() -> crate::QRCode {
-    use crate::{QRBuilder, Version, ECL};
+    use crate::{ECL, QRBuilder, Version};
     QRBuilder::new("dim-test")
         .ecl(ECL::M)
         .version(Version::V01)

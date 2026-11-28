@@ -322,12 +322,12 @@ pub const fn cci_bits(version: Version, mode: Mode) -> usize {
 
 /// Returns required **dividing polynomial** according to `version` and `ecl`
 pub const fn get_polynomial(version: Version, ecl: ECL) -> &'static [u8] {
+    use ECL::{H, L, M, Q};
     use Version::{
         V01, V02, V03, V04, V05, V06, V07, V08, V09, V10, V11, V12, V13, V14, V15, V16, V17, V18,
         V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36,
         V37, V38, V39, V40,
     };
-    use ECL::{H, L, M, Q};
 
     match (version, ecl) {
         (V01, L) => &[0, 87, 229, 146, 149, 238, 102, 21],

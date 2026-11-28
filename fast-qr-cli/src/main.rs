@@ -4,11 +4,11 @@ use std::io::{self, Read, Write};
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
-use anyhow::{anyhow, Context, Result};
+use anyhow::{Context, Result, anyhow};
 use clap::{Parser, ValueEnum};
-use fast_qr_reworked::convert::svg::SvgBuilder;
 use fast_qr_reworked::convert::Builder;
-use fast_qr_reworked::{Mode, QRBuilder, QRCode, Version, ECL};
+use fast_qr_reworked::convert::svg::SvgBuilder;
+use fast_qr_reworked::{ECL, Mode, QRBuilder, QRCode, Version};
 
 #[derive(Parser, Debug)]
 #[command(

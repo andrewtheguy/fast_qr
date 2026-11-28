@@ -13,15 +13,13 @@
 use std::io::Cursor;
 use std::path::PathBuf;
 
-use fast_qr_reworked::convert::svg::SvgBuilder;
 use fast_qr_reworked::convert::Builder;
+use fast_qr_reworked::convert::svg::SvgBuilder;
 use fast_qr_reworked::{ECL, Mask, Mode as EncodeMode, QRBuilder, QRCode, Version};
 
 use image::codecs::png::PngEncoder;
 use image::{ExtendedColorType, ImageEncoder, ImageReader};
-use rxing_reader::{
-    AIFlag, Eci, ErrorCorrectionLevel, Mode as DecodeMode, QrSymbol,
-};
+use rxing_reader::{AIFlag, Eci, ErrorCorrectionLevel, Mode as DecodeMode, QrSymbol};
 
 const ROUNDTRIP_SCALE: usize = 4;
 const ROUNDTRIP_MARGIN: usize = 4;
@@ -292,8 +290,7 @@ pub fn decode_rgba(rgba: &[u8], width: usize, height: usize) -> Vec<QrSymbol> {
 
 /// Run a luma buffer directly through the rxing-reader QR pipeline.
 pub fn decode_luma(luma: &[u8], width: usize, height: usize) -> Vec<QrSymbol> {
-    rxing_reader::decode_qr_codes_luma(luma, width, height, false, false, false, 1)
-        .expect("decode")
+    rxing_reader::decode_qr_codes_luma(luma, width, height, false, false, false, 1).expect("decode")
 }
 
 fn assert_decoded_symbol(symbols: &[QrSymbol], roundtrip_case: &RoundTripCase, path: &str) {
@@ -323,8 +320,7 @@ fn assert_decoded_symbol(symbols: &[QrSymbol], roundtrip_case: &RoundTripCase, p
         roundtrip_case.label
     );
     assert_eq!(
-        symbol.mask,
-        roundtrip_case.mask as u8,
+        symbol.mask, roundtrip_case.mask as u8,
         "{} {path}: mask mismatch",
         roundtrip_case.label
     );

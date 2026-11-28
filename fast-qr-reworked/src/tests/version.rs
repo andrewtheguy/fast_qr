@@ -7,7 +7,8 @@ fn version_format_l_mask0() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V05);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, true, false, true, true, true, true, true, false, false, false, true, false,
@@ -39,7 +40,8 @@ fn version_format_l_mask1() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V03);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, true, false, false, true, false, true, true, true, true, false, false, true,
@@ -71,7 +73,8 @@ fn version_format_l_mask2() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V06);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, true, true, true, false, true, true, false, true, false, true, false, true,
@@ -103,7 +106,8 @@ fn version_format_l_mask3() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V03);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, true, true, false, false, false, true, false, false, true, true, true, false,
@@ -135,7 +139,8 @@ fn version_format_l_mask4() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V06);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, false, false, true, true, false, false, false, true, false, true, true, true,
@@ -167,7 +172,8 @@ fn version_format_l_mask5() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V06);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, false, false, false, true, true, false, false, false, true, true, false, false,
@@ -201,7 +207,8 @@ fn version_format_l_mask6() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V06);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, false, true, true, false, false, false, true, false, false, false, false,
@@ -234,7 +241,8 @@ fn version_format_l_mask7() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V05);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, false, true, false, false, true, false, true, true, true, false, true, true,
@@ -266,7 +274,8 @@ fn version_format_m_mask0() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V01);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, true, false, true, false, false, false, false, false, true, false, false,
@@ -298,7 +307,8 @@ fn version_format_m_mask1() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V04);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, true, false, false, false, true, false, false, true, false, false, true,
@@ -330,7 +340,8 @@ fn version_format_m_mask2() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V02);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, true, true, true, true, false, false, true, true, true, true, true, false,
@@ -362,7 +373,8 @@ fn version_format_m_mask3() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V06);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, true, true, false, true, true, false, true, false, false, true, false, true,
@@ -394,7 +406,8 @@ fn version_format_m_mask4() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V01);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, false, false, true, false, true, true, true, true, true, true, false, false,
@@ -426,7 +439,8 @@ fn version_format_m_mask5() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V02);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, false, false, false, false, false, true, true, false, false, true, true, true,
@@ -458,7 +472,8 @@ fn version_format_m_mask6() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V01);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, false, true, true, true, true, true, false, false, true, false, true, true,
@@ -490,7 +505,8 @@ fn version_format_m_mask7() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V03);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, false, true, false, true, false, true, false, true, false, false, false,
@@ -522,7 +538,8 @@ fn version_format_q_mask0() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V04);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, true, false, true, false, true, false, true, false, true, true, true, true,
@@ -554,7 +571,8 @@ fn version_format_q_mask1() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V02);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, true, false, false, false, false, false, true, true, false, true, false,
@@ -586,7 +604,8 @@ fn version_format_q_mask2() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V04);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, true, true, true, true, true, false, false, true, true, false, false, false,
@@ -618,7 +637,8 @@ fn version_format_q_mask3() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V05);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, true, true, false, true, false, false, false, false, false, false, true, true,
@@ -650,7 +670,8 @@ fn version_format_q_mask4() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V01);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, false, false, true, false, false, true, false, true, true, false, true, false,
@@ -682,7 +703,8 @@ fn version_format_q_mask5() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V05);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, false, false, false, false, true, true, false, false, false, false, false,
@@ -714,7 +736,8 @@ fn version_format_q_mask6() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V02);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, false, true, true, true, false, true, true, false, true, true, false, true,
@@ -746,7 +769,8 @@ fn version_format_q_mask7() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V01);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, false, true, false, true, true, true, true, true, false, true, true, false,
@@ -778,7 +802,8 @@ fn version_format_h_mask0() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V06);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, true, false, true, true, false, true, false, false, false, true, false,
@@ -810,7 +835,8 @@ fn version_format_h_mask1() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V02);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, true, false, false, true, true, true, false, true, true, true, true, true,
@@ -842,7 +868,8 @@ fn version_format_h_mask2() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V04);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, true, true, true, false, false, true, true, true, false, false, true, true,
@@ -874,7 +901,8 @@ fn version_format_h_mask3() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V03);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, true, true, false, false, true, true, true, false, true, false, false, false,
@@ -906,7 +934,8 @@ fn version_format_h_mask4() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V02);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, false, false, true, true, true, false, true, true, false, false, false, true,
@@ -938,7 +967,8 @@ fn version_format_h_mask5() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V04);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, false, false, false, true, false, false, true, false, true, false, true,
@@ -970,7 +1000,8 @@ fn version_format_h_mask6() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V02);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, false, true, true, false, true, false, false, false, false, true, true,
@@ -1002,7 +1033,8 @@ fn version_format_h_mask7() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V01);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, false, true, false, false, false, false, false, true, true, true, false,
@@ -1034,7 +1066,8 @@ fn version_format_l_mask0_version23() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V23);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, true, false, true, true, true, true, true, false, false, false, true, false,
@@ -1115,7 +1148,8 @@ fn version_format_l_mask1_version29() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V29);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, true, false, false, true, false, true, true, true, true, false, false, true,
@@ -1196,7 +1230,8 @@ fn version_format_l_mask2_version40() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V40);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, true, true, true, false, true, true, false, true, false, true, false, true,
@@ -1277,7 +1312,8 @@ fn version_format_l_mask3_version8() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V08);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, true, true, false, false, false, true, false, false, true, true, true, false,
@@ -1358,7 +1394,8 @@ fn version_format_l_mask4_version36() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V36);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, false, false, true, true, false, false, false, true, false, true, true, true,
@@ -1439,7 +1476,8 @@ fn version_format_l_mask5_version22() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V22);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, false, false, false, true, true, false, false, false, true, true, false, false,
@@ -1520,7 +1558,8 @@ fn version_format_l_mask6_version10() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V10);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, false, true, true, false, false, false, true, false, false, false, false,
@@ -1601,7 +1640,8 @@ fn version_format_l_mask7_version17() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V17);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::L);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, true, false, true, false, false, true, false, true, true, true, false, true, true,
@@ -1682,7 +1722,8 @@ fn version_format_m_mask0_version14() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V14);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, true, false, true, false, false, false, false, false, true, false, false,
@@ -1763,7 +1804,8 @@ fn version_format_m_mask1_version30() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V30);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, true, false, false, false, true, false, false, true, false, false, true,
@@ -1844,7 +1886,8 @@ fn version_format_m_mask2_version37() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V37);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, true, true, true, true, false, false, true, true, true, true, true, false,
@@ -1925,7 +1968,8 @@ fn version_format_m_mask3_version22() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V22);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, true, true, false, true, true, false, true, false, false, true, false, true,
@@ -2006,7 +2050,8 @@ fn version_format_m_mask4_version31() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V31);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, false, false, true, false, true, true, true, true, true, true, false, false,
@@ -2087,7 +2132,8 @@ fn version_format_m_mask5_version13() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V13);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, false, false, false, false, false, true, true, false, false, true, true, true,
@@ -2168,7 +2214,8 @@ fn version_format_m_mask6_version22() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V22);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, false, true, true, true, true, true, false, false, true, false, true, true,
@@ -2249,7 +2296,8 @@ fn version_format_m_mask7_version7() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V07);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::M);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         true, false, false, true, false, true, false, true, false, true, false, false, false,
@@ -2330,7 +2378,8 @@ fn version_format_q_mask0_version20() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V20);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, true, false, true, false, true, false, true, false, true, true, true, true,
@@ -2411,7 +2460,8 @@ fn version_format_q_mask1_version33() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V33);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, true, false, false, false, false, false, true, true, false, true, false,
@@ -2492,7 +2542,8 @@ fn version_format_q_mask2_version24() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V24);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, true, true, true, true, true, false, false, true, true, false, false, false,
@@ -2573,7 +2624,8 @@ fn version_format_q_mask3_version18() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V18);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, true, true, false, true, false, false, false, false, false, false, true, true,
@@ -2654,7 +2706,8 @@ fn version_format_q_mask4_version31() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V31);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, false, false, true, false, false, true, false, true, true, false, true, false,
@@ -2735,7 +2788,8 @@ fn version_format_q_mask5_version17() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V17);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, false, false, false, false, true, true, false, false, false, false, false,
@@ -2816,7 +2870,8 @@ fn version_format_q_mask6_version11() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V11);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, false, true, true, true, false, true, true, false, true, true, false, true,
@@ -2897,7 +2952,8 @@ fn version_format_q_mask7_version15() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V15);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::Q);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, true, false, true, false, true, true, true, true, true, false, true, true, false,
@@ -2978,7 +3034,8 @@ fn version_format_h_mask0_version35() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V35);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, true, false, true, true, false, true, false, false, false, true, false,
@@ -3059,7 +3116,8 @@ fn version_format_h_mask1_version15() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V15);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, true, false, false, true, true, true, false, true, true, true, true, true,
@@ -3140,7 +3198,8 @@ fn version_format_h_mask2_version15() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V15);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, true, true, true, false, false, true, true, true, false, false, true, true,
@@ -3221,7 +3280,8 @@ fn version_format_h_mask3_version7() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V07);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, true, true, false, false, true, true, true, false, true, false, false, false,
@@ -3302,7 +3362,8 @@ fn version_format_h_mask4_version7() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V07);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, false, false, true, true, true, false, true, true, false, false, false, true,
@@ -3383,7 +3444,8 @@ fn version_format_h_mask5_version20() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V20);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, false, false, false, true, false, false, true, false, true, false, true,
@@ -3464,7 +3526,8 @@ fn version_format_h_mask6_version20() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V20);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, false, true, true, false, true, false, false, false, false, true, true,
@@ -3545,7 +3608,8 @@ fn version_format_h_mask7_version17() {
     const VERSION: Option<crate::version::Version> = Some(crate::version::Version::V17);
     const LEVEL: Option<crate::ecl::ECL> = Some(crate::ecl::ECL::H);
 
-    let mat = QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
+    let mat =
+        QRCode::new(CONTENT.as_bytes(), LEVEL, VERSION, None, MASK).expect("Couldn't create QR");
 
     const EXPECTED: [bool; 15] = [
         false, false, false, true, false, false, false, false, false, true, true, true, false,

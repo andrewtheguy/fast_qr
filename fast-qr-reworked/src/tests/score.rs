@@ -355,7 +355,11 @@ fn pattern() {
         DATA(T),
     ];
 
-    assert_eq!(test_score_pattern(&line), 40, "pre-light flanking, expected 40");
+    assert_eq!(
+        test_score_pattern(&line),
+        40,
+        "pre-light flanking, expected 40"
+    );
 
     // `1011101 0000`: 7-bit core then 4 light modules → 40.
     let line = [
@@ -372,7 +376,11 @@ fn pattern() {
         DATA(F),
     ];
 
-    assert_eq!(test_score_pattern(&line), 40, "post-light flanking, expected 40");
+    assert_eq!(
+        test_score_pattern(&line),
+        40,
+        "post-light flanking, expected 40"
+    );
 
     // `0000 1011101 0000`: matches both pre- and post-light patterns → 80.
     let line = [

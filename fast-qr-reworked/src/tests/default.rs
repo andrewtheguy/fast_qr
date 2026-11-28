@@ -1,5 +1,5 @@
-use crate::module::Module;
 use crate::QRCode;
+use crate::module::Module;
 
 pub(crate) const F: bool = false;
 pub(crate) const T: bool = true;

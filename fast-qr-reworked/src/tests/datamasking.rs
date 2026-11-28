@@ -1,5 +1,5 @@
-use crate::datamasking::Mask;
 use crate::QRCode;
+use crate::datamasking::Mask;
 
 const F: bool = false;
 const T: bool = true;
