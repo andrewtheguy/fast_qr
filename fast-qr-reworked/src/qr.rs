@@ -7,7 +7,7 @@ use core::ops::{Index, IndexMut};
 use crate::datamasking::Mask;
 use crate::encode::Mode;
 use crate::helpers;
-use crate::{encode, Version, ECL};
+use crate::{ECL, Version, encode};
 
 const QR_MAX_WIDTH: usize = 177;
 const QR_MAX_MODULES: usize = QR_MAX_WIDTH * QR_MAX_WIDTH;

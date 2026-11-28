@@ -1,7 +1,7 @@
-use fast_qr_reworked::convert::svg::SvgBuilder;
 use fast_qr_reworked::convert::Builder;
+use fast_qr_reworked::convert::svg::SvgBuilder;
 use fast_qr_reworked::qr::QRCodeError;
-use fast_qr_reworked::{Mode, QRBuilder, QRCode, ECL};
+use fast_qr_reworked::{ECL, Mode, QRBuilder, QRCode};
 use png::{BitDepth, ColorType, Encoder};
 use wasm_bindgen::prelude::*;
 
@@ -36,9 +36,7 @@ fn parse_mode(mode: &str) -> Result<Option<Mode>, String> {
         "numeric" => Ok(Some(Mode::Numeric)),
         "alphanumeric" => Ok(Some(Mode::Alphanumeric)),
         "byte" => Ok(Some(Mode::Byte)),
-        _ => Err(
-            "Invalid mode. Expected one of: auto, numeric, alphanumeric, byte".to_string(),
-        ),
+        _ => Err("Invalid mode. Expected one of: auto, numeric, alphanumeric, byte".to_string()),
     }
 }
 
@@ -680,11 +678,7 @@ mod tests {
                         .checked_mul(qr_size_usize)
                         .and_then(|base| base.checked_add(qr_col_usize))
                         .expect("QR index should be in range");
-                    if qrcode.data[qr_idx].value() {
-                        1
-                    } else {
-                        0
-                    }
+                    if qrcode.data[qr_idx].value() { 1 } else { 0 }
                 };
 
                 assert_eq!(

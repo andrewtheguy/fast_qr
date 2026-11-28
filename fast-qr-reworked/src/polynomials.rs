@@ -4,7 +4,7 @@
 #![warn(missing_docs)]
 
 use crate::hardcode;
-use crate::{Version, ECL};
+use crate::{ECL, Version};
 
 /// Used in the ring, convert a^x using `LOG[x % 255]` to it's decimal Galois-Field value
 const LOG: [u8; 256] = [

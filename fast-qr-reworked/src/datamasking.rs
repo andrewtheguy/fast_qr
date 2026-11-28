@@ -2,8 +2,8 @@
 #![deny(unsafe_code)]
 #![warn(missing_docs)]
 
-use crate::module::ModuleType;
 use crate::QRCode;
+use crate::module::ModuleType;
 
 /// The different mask patterns. The mask pattern should only be applied to
 /// the data and error correction portion of the QR code.

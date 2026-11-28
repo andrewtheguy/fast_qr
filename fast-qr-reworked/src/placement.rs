@@ -7,8 +7,8 @@ use crate::datamasking::Mask;
 use crate::encode::Mode;
 
 use crate::module::ModuleType;
-use crate::{datamasking, default, encode, polynomials, score, QRCode};
-use crate::{Version, ECL};
+use crate::{ECL, Version};
+use crate::{QRCode, datamasking, default, encode, polynomials, score};
 use core::iter::Rev;
 use core::ops::Range;
 

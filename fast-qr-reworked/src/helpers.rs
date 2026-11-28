@@ -2,8 +2,8 @@
 #![deny(unsafe_code)]
 #![warn(missing_docs)]
 
-use crate::module::Module;
 use crate::QRCode;
+use crate::module::Module;
 
 /// Used to print a ` ` (space)
 const EMPTY: char = ' ';
@@ -59,7 +59,7 @@ pub fn print_matrix_with_margin(qr: &QRCode) -> String {
 }
 
 #[cfg(test)]
-use crate::{compact::CompactQR, Version};
+use crate::{Version, compact::CompactQR};
 
 /// Convert a vector of u8 to it's representation in bits
 ///

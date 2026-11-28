@@ -5,7 +5,7 @@
 use crate::datamasking::Mask;
 use crate::module::Module;
 use crate::version::Version;
-use crate::{hardcode, QRCode, ECL};
+use crate::{ECL, QRCode, hardcode};
 
 /// Size of FIP (Finder Patterns)
 const POSITION_SIZE: usize = 7;
